@@ -346,7 +346,8 @@ const catalog: Sample[] = [
     file: "octagon-vertical.svg",
     network: "cat:oct",
     ref: "4",
-    def: octagonVerticalShield(6, 20, fill, stroke, text, 2, undefined!),
+    // Match IT:A-road proportions so the cut corners read as an octagon.
+    def: octagonVerticalShield(2, 10, fill, stroke, text, 2, undefined!),
   },
   {
     file: "pa-belt.svg",
