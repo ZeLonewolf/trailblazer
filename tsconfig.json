@@ -5,7 +5,7 @@
     "moduleResolution": "node",
     "ignoreDeprecations": "6.0",
     "strict": false,
-    "types": ["node", "geojson"],
+    "types": ["geojson"],
     "esModuleInterop": true,
     "allowSyntheticDefaultImports": true,
     "verbatimModuleSyntax": true,
