@@ -166,7 +166,7 @@ export interface SpriteConsumer {
     spriteID: string,
     image: ImageData | StyleImageInterface,
     options: Partial<StyleImageMetadata>,
-    update: boolean,
+    update: boolean
   ): void;
 }
 
